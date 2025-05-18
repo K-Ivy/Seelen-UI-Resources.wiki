@@ -1,4 +1,4 @@
-### Fully Customizable DOCK Options:
+### Guides:
 ---
 - 1. How to configure "**background-image**" string:
 
@@ -39,3 +39,5 @@
       - "**background-position: auto;**" (cover, contain, auto)
 
 ---
+
+### Variables to target if wanted for Animations
