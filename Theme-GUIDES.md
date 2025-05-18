@@ -3,6 +3,7 @@
 - 1. How to configure "**background-image**" string:
 
   - ### Gradients:
+      - degrees: (to top, to right, to bottom, to left)
 
       - **1.** "**background-image: radial-gradient(circle at center, #ff0000, #0000ff 80%);**"
       ![image](https://github.com/user-attachments/assets/28e2b8e0-9010-4a63-aa38-968f39793240)
