@@ -13,6 +13,10 @@
 
 3> **Save & Exit**. And your done! Enable you module and update the color as you want.
 
+Video Demo:
+https://github.com/user-attachments/assets/51203c30-d532-41d9-9151-dc6bdd475f86
+
+
 ## AVAILABLE IDS FOR USE:
 
 - **@color/first-color-slot**
