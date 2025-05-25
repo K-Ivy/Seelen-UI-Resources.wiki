@@ -1,9 +1,11 @@
 ### How to 'Combine' Toolbar Modules
 - _**First** Position them_. **_And then_** simply play with border-radius and margin to combine. 
 
+... ![image](https://github.com/user-attachments/assets/d081e35d-02e8-4182-9465-24d2d95b45df)
+
 ---
 
-**- As an example, I'll combine the "User Folder" module, a “-” Seperator and the "Notifications" Module.**
+**- As an example, I'll combine the "User Folder" module, a “-” Seperator and the "Notifications" Module.** (_As shown in the above image_)
 
 **> User Folder**: On the _left-side_
 ```
