@@ -20,6 +20,25 @@
 **Seperator**: In the _middle_
 
 - _**You have to use the debug version**_ to get the **ID** of the default seperators and anything added with "Add Custom Text Item" option in module menu.
+
+- Or if you dont want to get the debug version, you can just make a plugin that just prints text and use it's selector instead.
+
+<details>
+<summary>↳ Plugin Example</summary>
+
+```
+id: '@custom/text'
+icon: MdCenterFocusWeak
+target: '@seelen/fancy-toolbar'
+plugin:
+  type: generic
+  template: 'return "//";'
+  style:
+     flexShrink: 0
+```
+
+</details> 
+
 ```
     .ft-bar-item[id="4672fe31-42ad-4f03-93dd-24f16bd7f584"] {
       border-right: none;
