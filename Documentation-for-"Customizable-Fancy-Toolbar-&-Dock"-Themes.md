@@ -1,11 +1,9 @@
 **Navigatation:**
-- [Fully Customizable Fancy Toolbar & Dock Options](https://github.com/K-Ivy/Seelen-UI-Resources/wiki/Wiki-Documentation-for-%22Customizable-Fancy-Toolbar-&-Dock-Themes%22#fully-customizable-fancy-toolbar--dock-options)
-
-- [Fully Customizable Fancy Toolbar Specific Options](https://github.com/K-Ivy/Seelen-UI-Resources/wiki/Wiki-Documentation-for-%22Customizable-Fancy-Toolbar-&-Dock-Themes%22#fully-customizable-fancy-toolbar-specific-options)
+- [Customizable Toolbar and Dock Options](#fully-customizable-fancy-toolbar-and-dock-options)
 
 ---
 
-### Fully Customizable Fancy Toolbar & Dock Options
+### Fully Customizable Fancy Toolbar and Dock Options
 
 ---
 
