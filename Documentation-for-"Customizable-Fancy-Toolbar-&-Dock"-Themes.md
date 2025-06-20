@@ -1,9 +1,9 @@
 **Navigatation:**
-- [Customizable Toolbar and Dock Options](#fully-customizable-fancy-toolbar-and-dock-options)
-
+- Fully Customizable Toolbar and Dock Options - [Click Here](#fully-customizable-toolbar-and-dock-options)
+- Fully Customizable Toolbar Specific Options - [Click Here](#fully-customizable-toolbar-specific-options)
 ---
 
-### Fully Customizable Fancy Toolbar and Dock Options
+### Fully Customizable Toolbar and Dock Options
 
 ---
 
@@ -47,7 +47,7 @@ https://github.com/user-attachments/assets/df137d5b-53ae-4753-ae58-a7275b9bfb7b
 
 ---
 
-### Fully Customizable Fancy Toolbar Specific Options
+### Fully Customizable Toolbar Specific Options
 ♦ Toolbar Distance from Top
 
 ```↳ This option moves the toolbar down from the top edge as much as wanted ```
