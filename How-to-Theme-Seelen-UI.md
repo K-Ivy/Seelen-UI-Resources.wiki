@@ -232,12 +232,13 @@ Darkest: --config-accent-darkest-color
 ✦ **Also**, Seelen exposes dozens of additional system colors. Check this [Reference](https://gist.github.com/eythaann/cd9a3cda0206ce23a17f5ea00ec2ba06).
 
 ---
-✦ **Okay**, now lets go through the coding process itself.  
+✦ **Okay**, now lets go through the coding process itself. First going back up, note that colors can be in any **valid** form. EX: Hex Code, RGB, RGBA.
 
- ↳ Lets say we want to customize the seelen **Dock**. First, under styles, add the weg scope and have your references open on the side. Like [Seelen's Default Themes](https://github.com/eythaann/Seelen-UI/tree/master/static/themes) as noted at the top.
+ ↳ Now, lets say we want to customize the seelen **Dock**. First, under styles, add the weg scope as shown and have your references open on the side. Like [Seelen's Default Themes](https://github.com/eythaann/Seelen-UI/tree/master/static/themes) as noted.
 
-  ↳ Step by step, go through and using proper syntax, get your relevant classname and simply start to add options and override it's existing ones as you see fit: (**Remember, it is all CSS, so anything CSS applies!**)
+  ↳ Line by line, go through, get your relevant classnames, and at your own pace start to add options and override existing ones with your own.
  
+  ✦ **As a reminder, it is all CSS, so anything CSS applies!**
 ```css
 ...
 settings:
