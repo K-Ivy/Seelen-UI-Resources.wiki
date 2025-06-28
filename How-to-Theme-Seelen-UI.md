@@ -239,6 +239,7 @@ Darkest: --config-accent-darkest-color
   ↳ Step by step, go through and using proper syntax, get your relevant classname and simply start to add options and override it's existing ones as you see fit: (**Remember, it is all CSS, so anything CSS applies!**)
  
 ```css
+...
 settings:
   - syntax: <color>
     label:
@@ -266,3 +267,14 @@ styles:
       }
     }
 ```
+### Result:
+
+![image](https://github.com/user-attachments/assets/298fa020-9401-4e8a-bbac-303417741f88)
+
+---
+✦ **Now at this point**, you should understand how to theme and how it all works. **So instead of** going section by section, for each of the scopes, I will let you explore the **Demo Theme** I made for this guide which includes all the scopes (Dock, Toolbar, Window Manager, App Launcher). It is fully commented and has some extra things to help you on your way.
+
+### Here is a Preview of the end result:
+
+![image](https://github.com/user-attachments/assets/6c35937b-554f-4518-9de4-7e7067f00ce7)
+
