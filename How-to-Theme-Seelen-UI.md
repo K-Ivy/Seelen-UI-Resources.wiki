@@ -154,4 +154,115 @@ settings:
   }
 }
 ```
-  ✦ **Note**: For "string" settings, adding a fallback as shown above is good. Everything after the "**,**" is considered part of the fallback, so just put the code snippet like so. This way, if when changing the value in Seelen Settings, the code snippet becomes invalid, it doesn't break.
+  ✦ **Note**: For "**string**" variables, adding a fallback as shown above is good. Everything after the "**,**" is considered part of the fallback, so just put the code snippet like so. This way, if when changing the value in Seelen Settings, the code snippet becomes invalid, it doesn't break and instead uses this fallback.
+
+---
+ **3. Now we're onto writing the actual code for the theme**. With that, note:
+
+ ↳ **PROPER** and **CONSISTENT SPACING** and **INDENTATION**, is crucial, as it for the above that we went through!!! This is the most likely first cause of themes not working.
+
+  ↪ **Style Scopes:**
+- `weg`     - This target's the seelen **Dock**.
+- `toolbar` - This target's the seelen **Topbar**.
+- `wm`      - This target's the seelen **Window Manager**.
+- `launcher`- This targets the seelen **App Launcher**.
+
+  ↳ Here's how they are defined:
+
+ 「 **Styles** 」
+ 
+```css
+  ...
+  appTargetVersion:
+    - 2
+    - 3
+    - 8
+settings:
+  ...
+styles:
+  weg: |
+    /* Selectors */
+    ...
+
+  toolbar: |
+    /* Selectors */
+    ...
+
+  wm: |
+    /* Selectors */
+    ...
+
+  launcher: |
+    /* Selectors */
+    ...
+```
+
+  ↳ As shown, **each scope gets it's own indented block**.
+
+---
+✦ **Before going further, note that** Seelen UI automatically picks up your Windows Accent color and makes it available for use in different shades via variables (*usage as shown in step 2*).
+
+```css
+Regular: --config-accent-color - The pure color (like #ffbbaa)
+ ↳ --config-accent-color-rgb
+
+Light: --config-accent-light-color
+ ↳ --config-accent-light-color-rgb
+
+Lighter: --config-accent-lighter-color
+ ↳ --config-accent-lighter-color-rgb
+
+Lightest: --config-accent-lightest-color
+ ↳ --config-accent-lightest-color-rgb
+
+Dark: --config-accent-dark-color
+ ↳ --config-accent-dark-color-rgb
+
+Darker: --config-accent-darker-color
+ ↳ --config-accent-darker-color-rgb
+
+Darkest: --config-accent-darkest-color
+ ↳ --config-accent-darkest-color-rgb
+```
+  ↳ The -rgb are the same color, just in RGB (255, 255, 255) format, useful for creating gradients and other color effects. 
+```
+ ➙ Background color with opacity example: "background-color: rbga(var(--config-accent-darkest-color-rgb), 0.5);"
+```
+
+✦ **Also**, Seelen exposes dozens of additional system colors. Check this [Reference](https://gist.github.com/eythaann/cd9a3cda0206ce23a17f5ea00ec2ba06).
+
+---
+✦ **Okay**, now lets go through the coding process itself.  
+
+ ↳ Lets say we want to customize the seelen **Dock**. First, under styles, add the weg scope and have your references open on the side. Like [Seelen's Default Themes](https://github.com/eythaann/Seelen-UI/tree/master/static/themes) as noted at the top.
+
+  ↳ Step by step, go through and using proper syntax, get your relevant classname and simply start to add options and override it's existing ones as you see fit: (**Remember, it is all CSS, so anything CSS applies!**)
+ 
+```css
+settings:
+  - syntax: <color>
+    label:
+      en: "Dock Background Color"
+    name: '--example-color-var'
+    initialValue: '#def8ffdc'
+  - syntax: <length>
+    label:
+      en: "Dock Border Thickness"
+    name: '--example-length-var'
+    initialValue: 2
+    initialValueUnit: 'px'
+styles:
+  weg: |
+    /* Seelen DOCK */
+    .taskbar {               /* This is a main selector */
+      .taskbar-bg-layer-1 {  /* This is a sub selector of the above */
+        display: none;       /* In this example, we are hiding this layer for consistency. Otherwise, if bg-layer-2 has added transparency, bg-layer-1 will be shown under */
+      }
+
+      .taskbar-bg-layer-2 {
+        background-color: var(--example-color-var);      /* Setting dock's background via variable so it is customizable from within Seelen settings. */
+        border: var(--example-length-var) solid #acdae6; /* Adding a border around the dock, the thickness set via a variable so it is customizable as above. */
+        border-radius: 15px;                             /* Setting the corner rounding amount for the dock */
+      }
+    }
+```
