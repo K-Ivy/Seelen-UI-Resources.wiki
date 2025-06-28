@@ -1,5 +1,5 @@
 # Seelen UI: Theming Guide
-Seelen UI theming is done via **CSS**. This guide will walk you through the **basics of how it works**, **how to create your own themes** and **how to edit themes**.
+Seelen UI theming is done via **CSS/SCSS**. This guide will walk you through the **basics of how it works**, **how to create your own themes** and **how to edit themes**.
 
  ↳ **But, FIRST**, note that a theme is **NOT a plugin** or part of seelen's other features! Many seem use the word "plugin" as the umbrella term for everything **but in the case of Seelen UI**, do not do so (*especially when asking for help*). Everything is categorized specifically as they are not the same.
 
