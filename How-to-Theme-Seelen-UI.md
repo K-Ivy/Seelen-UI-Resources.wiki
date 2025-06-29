@@ -1,7 +1,7 @@
 # Seelen UI: Theming Guide
 Seelen UI theming is done via **CSS/SCSS** structure. This guide will walk you through the **basics of how it works**, **how to create your own themes** and **how to edit themes**.
 
- ↳ **But, FIRST**, note that a theme is **NOT a plugin** or part of seelen's other features! Many seem use the word "plugin" as the umbrella term for everything **but in the case of Seelen UI**, do not do so (*especially when asking for help*). Everything is categorized specifically as they are not the same.
+ ↳ **But, FIRST**, note that a theme is **NOT a plugin**! Many use the word "plugin" as the umbrella term for everything **but in the case of Seelen UI**, do not do so (*especially when asking for help*). Everything is categorized specifically as they are not the same.
 
  ↳ **Second**, be aware that seelen has a special debug version! This version lets you:
 ```yaml
@@ -433,7 +433,7 @@ styles:
 
 ---
 ### HOW DO YOU GO ABOUT EDITING A THEME?
-◈ To EDIT a Theme (or any adjacent resource) you downloaded from the Seelen UI website in some way, follow these steps:**
+◈ To EDIT a Theme (or any adjacent resource) you downloaded from the Seelen UI website in some way, follow these steps:
 
  ↳ 1. **Enable Developer Tools** in seelen settings ***extras tab*** and afterwards, go to resources tab > *themes*.
 
