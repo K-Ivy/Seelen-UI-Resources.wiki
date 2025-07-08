@@ -31,12 +31,3 @@ https://github.com/user-attachments/assets/59737ef4-d8e6-4549-8a9c-4eaa43498319
 ↳ **heartbeat**
 
 https://github.com/user-attachments/assets/fd723273-8565-4a0e-a9af-56f1cdae0988
-
-
-
-
-
-
-
-
-↳ **heartbeat**
