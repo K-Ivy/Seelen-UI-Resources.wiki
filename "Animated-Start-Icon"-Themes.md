@@ -1,8 +1,4 @@
-## Available Animations (If you have a request, create a post in issues or you may directly contribute)
-
-**Choose and set your animation like this:**
-
-![image](https://github.com/user-attachments/assets/0b408d38-1ad8-4094-ad39-b5ad5ec0c1c0)
+_> If you have a request, create a post in issues or you may directly contribute_.
 
 ↳ **pop-weak**
 
