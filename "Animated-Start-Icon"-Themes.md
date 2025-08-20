@@ -1,4 +1,4 @@
-## Available Animations (You can request ones to be added)
+## Available Animations (If you have a request, create a post in issues or you may directly contribute)
 
 **Choose and set your animation like this:**
 
