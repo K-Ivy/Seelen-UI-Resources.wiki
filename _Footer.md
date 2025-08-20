@@ -1,1 +1,0 @@
-### If you would like to contribute presets, just let me know via discord or github issue!
