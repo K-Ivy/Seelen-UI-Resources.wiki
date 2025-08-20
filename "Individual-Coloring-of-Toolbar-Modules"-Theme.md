@@ -2,20 +2,20 @@
 
 **1>** Go to "C:\Users\USER-NAME\AppData\Roaming\com.seelen.seelen-ui\plugins" and,
  
-**2>** **Open your plugins .yml**
+**2>** **Open your plugin's .yml**
 
-   - If it is a **.slu,** enable "**Developer Tools**" in seelen setting's '**Extras**' Tab and **export** the plugin to .yml and use that instead.
+   - If it is a **.slu,** enable "**Developer Tools**" in seelen setting's '**Extras**' Tab and **export** the plugin to .yml and use that instead of the .slu (place in same folder and delete the .slu)
 
-2> Update the plugins ID to match one of the ones listed below. 
+3> Update the plugins ID to match one of those listed below. 
 
-   - ###  _Example_: 
-   - **id: '@launch/gamehud'** -> **id: '@color/first-color-slot'**
+   - **Example** — **id: '@launch/gamehud'** -> **id: '@color/first-color-slot'**
 
-3> **Save & Exit**. And your done! Enable you module and update the color as you want.
+4> **Save & Exit**. And your done! Enable you module and update the color as you want from the settings menu
 
-Video Demo:
+> Video Demo:
 https://github.com/user-attachments/assets/51203c30-d532-41d9-9151-dc6bdd475f86
 
+---
 
 ## AVAILABLE IDS FOR USE:
 
