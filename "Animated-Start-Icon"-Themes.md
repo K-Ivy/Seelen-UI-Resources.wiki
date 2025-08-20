@@ -1,5 +1,6 @@
 _> If you have a request, create a post in issues or you may directly contribute_.
 
+## Available Animations
 ↳ **pop-weak**
 
 https://github.com/user-attachments/assets/e986bf44-622f-4351-bbfb-8a1f0fa4d716
