@@ -66,9 +66,9 @@ metadata:
     - 3
     - 8
 ```
- ↪ **ID** is your theme's *Friendly Identifier*. Make it unique.
+ ➝ **ID** is your theme's *Friendly Identifier*. Make it unique.
 
- ↪ **Displayname / Description** can be set as above or if you want to add language translations, like so:
+ ➝ **Displayname / Description** can be set as above or if you want to add language translations, like so:
 ```yaml
   ...
   displayName:
@@ -84,9 +84,9 @@ metadata:
 ```
     ✦ **Note**: You dont have to do this manually. The [Resource Creator Tool](https://seelen.io/resources/eythaann/resource-creator-tool) can add mtl translations for you.
 
- ↪ **Tags** allow for easier identification. *weg* here is the dock, and *toolbar* is the topbar.
+ ➝ **Tags** allow for easier identification. *weg* here is the dock, and *toolbar* is the topbar.
 
- ↪ **AppTargetVersion** should be set to the latest Seelen UI version at the time of creating.
+ ➝ **AppTargetVersion** should be set to the latest Seelen UI version at the time of creating.
 
  ➙ The relevant metadata you define here will be overriden by what you set on the site if/when uploading.
 
@@ -95,7 +95,7 @@ metadata:
 
  ↳ So how does it work? Simply, instead of hardcoding values, you define variables whose values you'll have be the snippets of code you want to be changeable.
 
-  ↪ **Available Syntax Types:**
+  ➝ **Available Syntax Types:**
 - `<string>` - Most flexible. Can be used for any plain text or value.
 - `<number>` - For numeric values, without units.
 - `<length>` - For numeric values, with units (px, em, rem, etc.)
@@ -161,7 +161,7 @@ settings:
 
  ↳ **PROPER** and **CONSISTENT SPACING** and **INDENTATION**, is crucial, as it for the above that we went through!!! This is the most likely first cause of themes not working.
 
-  ↪ **Style Scopes:**
+  ➝ **Style Scopes:**
 - `weg`     - This target's the seelen **Dock**.
 - `toolbar` - This target's the seelen **Topbar**.
 - `wm`      - This target's the seelen **Window Manager**.
