@@ -19,62 +19,63 @@ https://github.com/user-attachments/assets/51203c30-d532-41d9-9151-dc6bdd475f86
 
 ## AVAILABLE IDS FOR USE:
 
-- **@color/custom-color-extra-one**
+- **@color/color-extra-one**
 
-- **@color/custom-color-extra-two**
+- **@color/color-extra-two**
 
-- **@color/custom-color-extra-three**
+- **@color/color-extra-three**
 
-- **@color/custom-color-extra-four**
+- **@color/color-extra-four**
 
-- **@color/custom-color-extra-five**
+- **@color/color-extra-five**
 
-- **@color/custom-color-extra-six**
+- **@color/color-extra-six**
 
-- **@color/custom-color-extra-seven**
+- **@color/color-extra-seven**
 
-- **@color/custom-color-extra-eigth**
+- **@color/color-extra-eigth**
 
-- **@color/custom-color-extra-nine**
+- **@color/color-extra-nine**
 
-- **@color/custom-color-extra-ten**
+- **@color/color-extra-ten**
 
-- **@color/custom-color-extra-eleven**
+- **@color/color-extra-eleven**
 
-- **@color/custom-color-extra-twelve**
+- **@color/color-extra-twelve**
 
-- **@color/custom-color-extra-thirteen**
+- **@color/color-extra-thirteen**
 
-- **@color/custom-color-extra-fourteen**
+- **@color/color-extra-fourteen**
 
-- **@color/custom-color-extra-fifteen**
+- **@color/color-extra-fifteen**
 
-- **@color/custom-color-extra-sixteen**
+- **@color/color-extra-sixteen**
 
-- **@color/custom-color-extra-seventeen**
+- **@color/color-extra-seventeen**
 
-- **@color/custom-color-extra-eighteen**
+- **@color/color-extra-eighteen**
 
-- **@color/custom-color-extra-nineteen**
+- **@color/color-extra-nineteen**
 
-- **@color/custom-color-extra-twenty**
+- **@color/color-extra-twenty**
 
-- **@color/custom-color-extra-twentyone**
+- **@color/color-extra-twentyone**
 
-- **@color/custom-color-extra-twentytwo**
+- **@color/color-extra-twentytwo**
 
-- **@color/custom-color-extra-twentythree**
+- **@color/color-extra-twentythree**
 
-- **@color/custom-color-extra-twentyfour**
+- **@color/color-extra-twentyfour**
 
-- **@color/custom-color-extra-twentyfive**
+- **@color/color-extra-twentyfive**
 
-- **@color/custom-color-extra-twentysix**
+- **@color/color-extra-twentysix**
 
-- **@color/custom-color-extra-twentyseven**
+- **@color/color-extra-twentyseven**
 
-- **@color/custom-color-extra-twentyeight**
+- **@color/color-extra-twentyeight**
 
-- **@color/custom-color-extra-twentynine**
+- **@color/color-extra-twentynine**
 
-- **@color/custom-color-extra-thirty**
+- **@color/color-extra-thirty**
+
