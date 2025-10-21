@@ -33,7 +33,7 @@
 
 ● The ***main reason*** for high usage will likely be up to what **resource(s)** you are using. Save a few, all resources on the site are *User Created* resources and as such they may not consider optimizations or the extent of there work just has a high impact (those that deal with animations add the most overhead). Make sure to check!
 
-# How to I make a certain app not show on the dock?
+# How to make certain apps not show on the dock
 ● Seelen settings > Settings by Application > Create New Item > Fill out > Check "Hide from dock/taskbar" at the bottom.
 
 > Match via Exe: Open Taskmanager, right click your app, go to properties, copy the full name (ex: terminal.exe) over to the 'Identifier' field and keep matching strategy to 'Equals' and your done.
