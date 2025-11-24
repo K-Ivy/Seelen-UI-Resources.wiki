@@ -5,9 +5,9 @@ https://github.com/user-attachments/assets/d37df9f4-db75-48f0-946e-38096eb7d8d8
 
 ### Phone recording (screen capture not properly capturing):
 
-Slide (Up)
+Slide (Down)
 
-https://github.com/user-attachments/assets/6518b83c-2399-4a9d-a53c-d5328b201731
+https://github.com/user-attachments/assets/e860aa51-6371-49f7-a754-4b46c6c348ca
 
 Zoom (Low)
 
