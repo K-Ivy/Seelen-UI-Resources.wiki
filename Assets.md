@@ -23,3 +23,9 @@ https://github.com/user-attachments/assets/56d93f61-c627-465a-acb2-81661cc07134
 
 https://github.com/user-attachments/assets/a272b97f-9625-407f-90ce-2db900a20d81
 
+Blog:
+
+<img width="854" height="408" alt="{B0832F4A-DBE5-4F73-B953-8A79D2956ADE}" src="https://github.com/user-attachments/assets/4fb22f9b-54a0-4d12-8b9e-da0782f87309" />
+
+https://github.com/user-attachments/assets/b7d594b3-ff0f-47e0-ad63-c7dfb9ab90ac
+
