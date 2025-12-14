@@ -9,6 +9,16 @@
 
 ・**Replace** with a preset from below, save, and launch back in. **Ensure proper indentation is kept!**
 
+**Preset Types:**
+
+- [Dark Mode](#dark-mode)
+
+- [Light Mode](#light-mode)
+
+- [Other](#other)
+
+---
+
 # Dark Mode
 
 ♦ **Floating** (Default)
@@ -707,4 +717,131 @@
 > ```
 > </details>
 
-### If you would like to contribute presets, just let me know via discord or github issue!
+# Light Mode
+
+♦ **Floating** (Default)
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+♦ **Floating - No Rounding**
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+ 
+
+♦ **Mainland**
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+
+♦ **Mainland - No Rounding**
+
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+ 
+
+♦ **Islands**
+
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+
+♦ **Islands - No Rounding**
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+ 
+
+♦ **Small Islands**
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+♦ **Small Islands - No Rounding**
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+ 
+
+♦ **Bubbles**
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+♦ **Bubbles - No Rounding**
+
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+
+> ```
+> </details>
+
+ 
+
+# Other
+
+### If you would like to contribute presets, share in https://github.com/K-Ivy/Seelen-UI-Resources/discussions/6 or dm or ping it to me on the Seelen UI Discord!
