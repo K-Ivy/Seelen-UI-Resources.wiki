@@ -1,4 +1,4 @@
-# Do not use the below utill updated theme is releashed! (sometime after seelen v.2.4.10)
+# Do not use the below utill updated theme is releashed (updating and creating presets)! (sometime after seelen v.2.4.10)
 
 ### How to apply a preset
 ╰╴ First, **CLOSE** out of Seelen UI and:
