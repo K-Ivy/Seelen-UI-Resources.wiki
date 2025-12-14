@@ -29,3 +29,5 @@ Blog:
 
 https://github.com/user-attachments/assets/b7d594b3-ff0f-47e0-ad63-c7dfb9ab90ac
 
+<img width="730" height="753" alt="seelen-ui_MgrtnHlv5K" src="https://github.com/user-attachments/assets/f6157dfd-4a47-4e63-a5f5-30b7552323a1" />
+
