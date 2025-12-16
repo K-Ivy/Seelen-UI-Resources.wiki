@@ -126,7 +126,7 @@
 > </details>
  
 
-♦ **Grouped**
+♦ **Islet**
 
 <img width="986" height="22" alt="23af" src="https://github.com/user-attachments/assets/1463c66b-dfa7-45f4-a2db-e62da05ee464" />
 
@@ -214,42 +214,7 @@
 > ```
 > </details>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+---
 
 # Light Mode
 
@@ -542,7 +507,7 @@
 > </details>
  
 
-♦ **Groups**
+♦ **Islet**
 
 <img width="986" height="22" alt="12" src="https://github.com/user-attachments/assets/8e629d10-95fa-4ca8-905d-148d1a8d5c45" />
 
