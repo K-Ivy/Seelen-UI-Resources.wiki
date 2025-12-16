@@ -1,4 +1,4 @@
-# Do not use the below utill updated theme is releashed (updating and creating presets)! (sometime after seelen v.2.4.10)
+# Do not use the below utill updated theme is releashed (sometime after seelen v.2.4.10)!
 
 ### How to apply a preset
 ╰╴ First, **CLOSE** out of Seelen UI and:
@@ -8,6 +8,12 @@
 ・**Find** > `"@k-ivy/kivy-custom-ftbr": {}` (If values present, you can manually clear or clear it by reseting all values to default from theme settings),
 
 ・**Replace** with a preset from below, save, and launch back in. **Ensure proper indentation is kept!**
+- **Note**: If you have multiple themes with settings, ensure you add " , " at the end of " } " if required (check if it is present before you replace):
+```
+    "@k-ivy/kivy-custom-ftbr": {
+      "--variable-example": "0px",
+    },
+```
 
 **Preset Types:**
 
@@ -29,49 +35,182 @@
 
 ♦ **Mainland**
 
+<img width="986" height="22" alt="23a" src="https://github.com/user-attachments/assets/df4bd117-80c8-4781-88fd-76fb7851d82e" />
 
 > <details>
 > <summary>Expand for Preset</summary>
 > 
 > ```yaml
-
+>    "@k-ivy/kivy-custom-ftbr": {
+>      "--ftbr-bottom-left-border-radius": "0px",
+>      "--ftbr-bottom-left-border-radius-hovered": "0px",
+>      "--ftbr-bottom-right-border-radius": "0px",
+>      "--ftbr-bottom-right-border-radius-hovered": "0px",
+>      "--ftbr-distance-bottom": "0px",
+>      "--ftbr-distance-top": "0px",
+>      "--ftbr-force-mtbr-bdr-bg-bla": "0px",
+>      "--ftbr-force-mtbr-bdr-bg-bra": "0px",
+>      "--ftbr-force-mtbr-bdr-bg-tla": "0px",
+>      "--ftbr-force-mtbr-bdr-bg-tra": "0px",
+>      "--ftbr-left-border-color": "#00000000",
+>      "--ftbr-right-border-color": "#00000000",
+>      "--ftbr-toolbar-base-width-str": "100%",
+>      "--ftbr-toolbar-distance-maximized-bottoma": "0px",
+>      "--ftbr-toolbar-distance-maximized-topa": "0px",
+>      "--ftbr-toolbar-state-width-stra": "100%",
+>      "--ftbr-top-border-color": "#00000000",
+>      "--ftbr-top-left-border-radius": "0px",
+>      "--ftbr-top-left-border-radius-hovered": "0px",
+>      "--ftbr-top-right-border-radius": "0px",
+>      "--ftbr-top-right-border-radius-hovered": "0px",
+>      "--toolbar-hovered-left-border-color": "#00000000",
+>      "--toolbar-hovered-right-border-color": "#00000000",
+>      "--toolbar-hovered-top-border-color": "#00000000"
+>    }
 > ```
 > </details>
  
 
 ♦ **Islands**
 
-
+<img width="986" height="22" alt="23af" src="https://github.com/user-attachments/assets/657121b0-c833-4154-af09-b50c4b30311c" />
 
 > <details>
 > <summary>Expand for Preset</summary>
 > 
 > ```yaml
-
+>    "@k-ivy/kivy-custom-ftbr": {
+>      "--centerg-background-color": "#222222cc",
+>      "--centerg-background-color-hover": "#222222cc",
+>      "--centerg-bottom-border-color": "#29292933",
+>      "--centerg-hovered-bottom-border-color": "#31323366",
+>      "--centerg-hovered-left-border-color": "#31323366",
+>      "--centerg-hovered-right-border-color": "#31323366",
+>      "--centerg-hovered-top-border-color": "#31323366",
+>      "--centerg-left-border-color": "#29292933",
+>      "--centerg-right-border-color": "#29292933",
+>      "--centerg-top-border-color": "#29292933",
+>      "--ftbr-background-color": "#00000000",
+>      "--ftbr-background-color-hover": "#00000000",
+>      "--ftbr-border-thickness": "0px",
+>      "--ftbr-bottom-border-color": "#00000000",
+>      "--ftbr-left-border-color": "#00000000",
+>      "--ftbr-right-border-color": "#00000000",
+>      "--ftbr-top-border-color": "#00000000",
+>      "--leftg-background-color": "#222222cc",
+>      "--leftg-background-color-hover": "#222222cc",
+>      "--leftg-bottom-border-color": "#29292933",
+>      "--leftg-hovered-bottom-border-color": "#31323366",
+>      "--leftg-hovered-left-border-color": "#31323366",
+>      "--leftg-hovered-right-border-color": "#31323366",
+>      "--leftg-hovered-top-border-color": "#31323366",
+>      "--leftg-left-border-color": "#29292933",
+>      "--leftg-right-border-color": "#29292933",
+>      "--leftg-top-border-color": "#29292933",
+>      "--rightg-background-color": "#222222cc",
+>      "--rightg-background-color-hover": "#222222cc",
+>      "--rightg-bottom-border-color": "#29292933",
+>      "--rightg-hovered-bottom-border-color": "#31323366",
+>      "--rightg-hovered-left-border-color": "#31323366",
+>      "--rightg-hovered-right-border-color": "#31323366",
+>      "--rightg-hovered-top-border-color": "#31323366",
+>      "--rightg-left-border-color": "#29292933",
+>      "--rightg-right-border-color": "#29292933",
+>      "--rightg-top-border-color": "#29292933",
+>      "--toolbar-hovered-bottom-border-color": "#00000000",
+>      "--toolbar-hovered-left-border-color": "#00000000",
+>      "--toolbar-hovered-right-border-color": "#00000000",
+>      "--toolbar-hovered-top-border-color": "#00000000"
+>    }
 > ```
 > </details>
  
 
-♦ **Small Islands**
+♦ **Grouped**
 
+<img width="986" height="22" alt="23af" src="https://github.com/user-attachments/assets/1463c66b-dfa7-45f4-a2db-e62da05ee464" />
 
 > <details>
 > <summary>Expand for Preset</summary>
 > 
 > ```yaml
-
+>    "@k-ivy/kivy-custom-ftbr": {
+>      "--centerg-background-color": "#222222cc",
+>      "--centerg-background-color-hover": "#222222cc",
+>      "--centerg-bottom-border-color": "#29292933",
+>      "--centerg-hovered-bottom-border-color": "#31323366",
+>      "--centerg-hovered-left-border-color": "#31323366",
+>      "--centerg-hovered-right-border-color": "#31323366",
+>      "--centerg-hovered-top-border-color": "#31323366",
+>      "--centerg-left-border-color": "#29292933",
+>      "--centerg-right-border-color": "#29292933",
+>      "--centerg-top-border-color": "#29292933",
+>      "--ftbr-background-color": "#00000000",
+>      "--ftbr-background-color-hover": "#00000000",
+>      "--ftbr-border-thickness": "0px",
+>      "--ftbr-bottom-border-color": "#00000000",
+>      "--ftbr-group-max-content": "max-content",
+>      "--ftbr-left-border-color": "#00000000",
+>      "--ftbr-right-border-color": "#00000000",
+>      "--ftbr-top-border-color": "#00000000",
+>      "--leftg-background-color": "#222222cc",
+>      "--leftg-background-color-hover": "#222222cc",
+>      "--leftg-bottom-border-color": "#29292933",
+>      "--leftg-hovered-bottom-border-color": "#31323366",
+>      "--leftg-hovered-left-border-color": "#31323366",
+>      "--leftg-hovered-right-border-color": "#31323366",
+>      "--leftg-hovered-top-border-color": "#31323366",
+>      "--leftg-left-border-color": "#29292933",
+>      "--leftg-right-border-color": "#29292933",
+>      "--leftg-top-border-color": "#29292933",
+>      "--rightg-background-color": "#222222cc",
+>      "--rightg-background-color-hover": "#222222cc",
+>      "--rightg-bottom-border-color": "#29292933",
+>      "--rightg-hovered-bottom-border-color": "#31323366",
+>      "--rightg-hovered-left-border-color": "#31323366",
+>      "--rightg-hovered-right-border-color": "#31323366",
+>      "--rightg-hovered-top-border-color": "#31323366",
+>      "--rightg-left-border-color": "#29292933",
+>      "--rightg-right-border-color": "#29292933",
+>      "--rightg-top-border-color": "#29292933",
+>      "--toolbar-hovered-bottom-border-color": "#00000000",
+>      "--toolbar-hovered-left-border-color": "#00000000",
+>      "--toolbar-hovered-right-border-color": "#00000000",
+>      "--toolbar-hovered-top-border-color": "#00000000"
+>    }
 > ```
 > </details>
  
 
 ♦ **Bubbles**
 
+<img width="986" height="22" alt="324" src="https://github.com/user-attachments/assets/04aa6cd7-f621-41c4-b9b1-d429f2f7f42b" />
 
 > <details>
 > <summary>Expand for Preset</summary>
 > 
 > ```yaml
-
+>    "@k-ivy/kivy-custom-ftbr": {
+>      "--ftbr-background-color": "#00000000",
+>      "--ftbr-background-color-hover": "#00000000",
+>      "--ftbr-border-thickness": "0px",
+>      "--ftbr-bottom-border-color": "#00000000",
+>      "--ftbr-distance-bottom": "0px",
+>      "--ftbr-distance-top": "0px",
+>      "--ftbr-left-border-color": "#00000000",
+>      "--ftbr-right-border-color": "#00000000",
+>      "--ftbr-toolbar-base-width-str": "100%",
+>      "--ftbr-toolbar-distance-maximized-bottoma": "0px",
+>      "--ftbr-toolbar-distance-maximized-topa": "0px",
+>      "--ftbr-toolbar-state-width-stra": "100%",
+>      "--ftbr-top-border-color": "#00000000",
+>      "--leftg-horizontal-pos": "-12px",
+>      "--rightg-horizontal-pos": "-12px",
+>      "--toolbar-hovered-bottom-border-color": "#00000000",
+>      "--toolbar-hovered-left-border-color": "#00000000",
+>      "--toolbar-hovered-right-border-color": "#00000000",
+>      "--toolbar-hovered-top-border-color": "#00000000"
+>    }
 > ```
 > </details>
 
