@@ -23,13 +23,12 @@
 
 ♦ **Floating** (Default)
 
-<img width="986" height="25" alt="a" src="https://github.com/user-attachments/assets/fc9beb55-26f2-434c-9208-0d7254133605" />
+<img width="986" height="22" alt="12s" src="https://github.com/user-attachments/assets/cbcdb1d6-c527-42d2-bf0e-02e1b1eb19c1" />
 
  
 
 ♦ **Mainland**
 
-<img width="986" height="22" alt="d" src="https://github.com/user-attachments/assets/a949d9e3-5693-4bda-9ad1-1d8d94cc84a0" />
 
 > <details>
 > <summary>Expand for Preset</summary>
@@ -42,7 +41,6 @@
 
 ♦ **Islands**
 
-<img width="986" height="22" alt="1" src="https://github.com/user-attachments/assets/1d557d5c-ce52-49bf-8fcc-be1bc26ca394" />
 
 
 > <details>
@@ -56,7 +54,6 @@
 
 ♦ **Small Islands**
 
-<img width="986" height="22" alt="4" src="https://github.com/user-attachments/assets/31540dab-4981-4a02-a0b1-72967718f39b" />
 
 > <details>
 > <summary>Expand for Preset</summary>
@@ -69,7 +66,6 @@
 
 ♦ **Bubbles**
 
-<img width="986" height="22" alt="e" src="https://github.com/user-attachments/assets/861bf96c-14f6-4364-b74b-ebd093fc9582" />
 
 > <details>
 > <summary>Expand for Preset</summary>
