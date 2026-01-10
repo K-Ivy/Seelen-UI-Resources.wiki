@@ -709,6 +709,106 @@
 > </details>
  
 
+♦ **Shared By [l3ifk](https://github.com/l3ifk)**
+
+![534227302-4fb65779-c561-4095-bfe3-0199af06b909](https://github.com/user-attachments/assets/1cfd69e5-9da8-4118-a4c9-bffc5c1877e8)
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+>    "@k-ivy/kivy-custom-ftbr": {
+>      "--active-name-num-work-bdr-color-bot": "#fdfdfd",
+>      "--active-name-num-work-bdr-color-bot-state": "#ffffff",
+>      "--active-name-num-work-bdr-color-left": "#fdfdfd",
+>      "--active-name-num-work-bdr-color-left-state": "#ffffff",
+>      "--active-name-num-work-bdr-color-right": "#fdfdfd",
+>      "--active-name-num-work-bdr-color-right-state": "#ffffff",
+>      "--active-name-num-work-bdr-color-top": "#fdfdfd",
+>      "--active-name-num-work-bdr-color-top-state": "#ffffff",
+>      "--active-name-num-work-bdr-radius-botl": "13px",
+>      "--active-name-num-work-bgcolor": "#fdfdfd",
+>      "--active-name-num-work-bgcolor-state": "#ffffff",
+>      "--active-name-num-work-color": "#333333",
+>      "--active-name-num-work-color-state": "#151515",
+>      "--dotted-basel-bdr-color-bot": "#f8f8f8",
+>      "--dotted-basel-bdr-color-bot-state": "#fdfdfd",
+>      "--dotted-basel-bdr-color-left": "#f8f8f8",
+>      "--dotted-basel-bdr-color-left-state": "#fdfdfd",
+>      "--dotted-basel-bdr-color-right": "#f8f8f8",
+>      "--dotted-basel-bdr-color-right-state": "#fdfdfd",
+>      "--dotted-basel-bdr-color-top": "#f8f8f8",
+>      "--dotted-basel-bdr-color-top-state": "#fdfdfd",
+>      "--dotted-basel-bgcolor": "#f8f8f8",
+>      "--dotted-basel-bgcolor-state": "#fdfdfd",
+>      "--dotted-elem-active-color": "#403e3e",
+>      "--dotted-elem-active-color-state": "#212121",
+>      "--dotted-elem-inactive-color": "#656869",
+>      "--dotted-elem-inactive-color-state": "#464748",
+>      "--ftbr-background-color": "#f8f8f8cc",
+>      "--ftbr-background-color-hover": "#f8f8f8b3",
+>      "--ftbr-bottom-border-color": "#f8f8f833",
+>      "--ftbr-distance-top": "7px",
+>      "--ftbr-force-mtbr-bdr-bg-bla": "0px",
+>      "--ftbr-force-mtbr-bdr-bg-bra": "0px",
+>      "--ftbr-force-mtbr-bdr-bg-tla": "13px",
+>      "--ftbr-force-mtbr-bdr-bg-tra": "13px",
+>      "--ftbr-force-mtbr-bdr-left-bla": "13px",
+>      "--ftbr-force-mtbr-bdr-left-bra": "13px",
+>      "--ftbr-left-border-color": "#f8f8f833",
+>      "--ftbr-module-border-thickness": "0px",
+>      "--ftbr-module-bottom-border-color": "#f8f8f8",
+>      "--ftbr-module-clickable-bg-color": "#f8f8f800",
+>      "--ftbr-module-clickable-bg-color-focused": "#fdfdfd",
+>      "--ftbr-module-clickable-bg-color-hovered": "#fdfdfd",
+>      "--ftbr-module-font-color": "#333333",
+>      "--ftbr-module-font-color-focused": "#151515",
+>      "--ftbr-module-font-color-hover": "#151515",
+>      "--ftbr-module-full-height": "22px",
+>      "--ftbr-module-left-border-color": "#f8f8f8",
+>      "--ftbr-module-right-border-color": "#f8f8f8",
+>      "--ftbr-module-state-heighta": "22px",
+>      "--ftbr-module-top-border-color": "#fdfdfd",
+>      "--ftbr-module-unclickable-bg-color": "#f8f8f800",
+>      "--ftbr-module-unclickable-bg-color-hovered": "#fdfdfd00",
+>      "--ftbr-right-border-color": "#f8f8f833",
+>      "--ftbr-toolbar-base-height-str": "32px",
+>      "--ftbr-toolbar-base-width-str": "66%",
+>      "--ftbr-toolbar-distance-maximized-topa": "0px",
+>      "--ftbr-toolbar-state-height-strs": "32px",
+>      "--ftbr-toolbar-state-width-stra": "100%",
+>      "--ftbr-toolbar-userhome-pfp-border-color": "#d1d1d1",
+>      "--ftbr-toolbar-userhome-pfp-border-color-hover": "#b4b4b4",
+>      "--ftbr-top-border-color": "#f8f8f833",
+>      "--inactive-name-num-work-bdr-color-bot": "#e9e9e9",
+>      "--inactive-name-num-work-bdr-color-bot-state": "#f8f8f8",
+>      "--inactive-name-num-work-bdr-color-left": "#e9e9e9",
+>      "--inactive-name-num-work-bdr-color-left-state": "#f8f8f8",
+>      "--inactive-name-num-work-bdr-color-right": "#e9e9e9",
+>      "--inactive-name-num-work-bdr-color-right-state": "#f8f8f8",
+>      "--inactive-name-num-work-bdr-color-top": "#e9e9e9",
+>      "--inactive-name-num-work-bdr-color-top-state": "#f8f8f8",
+>      "--inactive-name-num-work-bgcolor": "#e9e9e9",
+>      "--inactive-name-num-work-bgcolor-state": "#f8f8f8",
+>      "--inactive-name-num-work-color": "#4d4c4c",
+>      "--inactive-name-num-work-color-state": "#414040",
+>      "--toolbar-hovered-bottom-border-color": "#f8f8f866",
+>      "--toolbar-hovered-left-border-color": "#f8f8f866",
+>      "--toolbar-hovered-right-border-color": "#f8f8f866",
+>      "--toolbar-hovered-top-border-color": "#f8f8f866",
+>      "--toolbar-module-hovered-bottom-border-color": "#fdfdfd",
+>      "--toolbar-module-hovered-left-border-color": "#fdfdfd",
+>      "--toolbar-module-hovered-right-border-color": "#fdfdfd",
+>      "--toolbar-module-hovered-top-border-color": "#fdfdfd",
+>      "--toolbar-modules-box-shadow-color": "#00000000",
+>      "--toolbar-modules-hovered-outer-box-shadow": "0px 0px 0px 0px",
+>      "--toolbar-modules-outer-box-shadow": "0px 0px 0px 0px",
+>      "--toolbar-onmax-modules-drop-shadow-control": "0px 0px 0px 0px"
+>    }
+> ```
+> </details>
+ 
+
 # Other
 
 ...
