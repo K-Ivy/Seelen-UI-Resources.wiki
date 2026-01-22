@@ -211,6 +211,109 @@
 >    }
 > ```
 > </details>
+ 
+
+♦ **Shared By [Ahmet Tulmaç](https://github.com/fdeox)** - Dark variant of [l3ifk](https://github.com/l3ifk)'s preset.
+
+![preview](https://github.com/user-attachments/assets/4eba1c79-60df-46e6-9526-0be4ddca3cf3)
+
+> <details>
+> <summary>Expand for Preset</summary>
+> 
+> ```yaml
+>    "@k-ivy/kivy-custom-ftbr": {
+>      "--active-name-num-work-bdr-color-bot": "#2b2d31",
+>      "--active-name-num-work-bdr-color-bot-state": "#34363b",
+>      "--active-name-num-work-bdr-color-left": "#2b2d31",
+>      "--active-name-num-work-bdr-color-left-state": "#34363b",
+>      "--active-name-num-work-bdr-color-right": "#2b2d31",
+>      "--active-name-num-work-bdr-color-right-state": "#34363b",
+>      "--active-name-num-work-bdr-color-top": "#2b2d31",
+>      "--active-name-num-work-bdr-color-top-state": "#34363b",
+>      "--active-name-num-work-bdr-radius-botl": "13px",
+>      "--active-name-num-work-bgcolor": "#1f2125",
+>      "--active-name-num-work-bgcolor-state": "#24262b",
+>      "--active-name-num-work-color": "#e7e7e7",
+>      "--active-name-num-work-color-state": "#ffffff",
+>      "--centerg-side-gap": "6px",
+>      "--dotted-basel-bdr-color-bot": "#2a2c30",
+>      "--dotted-basel-bdr-color-bot-state": "#33353a",
+>      "--dotted-basel-bdr-color-left": "#2a2c30",
+>      "--dotted-basel-bdr-color-left-state": "#33353a",
+>      "--dotted-basel-bdr-color-right": "#2a2c30",
+>      "--dotted-basel-bdr-color-right-state": "#33353a",
+>      "--dotted-basel-bdr-color-top": "#2a2c30",
+>      "--dotted-basel-bdr-color-top-state": "#33353a",
+>      "--dotted-basel-bgcolor": "#1b1d21",
+>      "--dotted-basel-bgcolor-state": "#202228",
+>      "--dotted-elem-active-color": "#dcdcdc",
+>      "--dotted-elem-active-color-state": "#ffffff",
+>      "--dotted-elem-inactive-color": "#9aa0a6",
+>      "--dotted-elem-inactive-color-state": "#b0b6bd",
+>      "--ftbr-background-color": "#1b1d21cc",
+>      "--ftbr-background-color-hover": "#1b1d21b3",
+>      "--ftbr-bottom-border-color": "#2b2d3133",
+>      "--ftbr-distance-top": "7px",
+>      "--ftbr-force-mtbr-bdr-bg-bla": "0px",
+>      "--ftbr-force-mtbr-bdr-bg-bra": "0px",
+>      "--ftbr-force-mtbr-bdr-bg-tla": "13px",
+>      "--ftbr-force-mtbr-bdr-bg-tra": "13px",
+>      "--ftbr-force-mtbr-bdr-left-bla": "13px",
+>      "--ftbr-force-mtbr-bdr-left-bra": "13px",
+>      "--ftbr-group-max-content": "none",
+>      "--ftbr-left-border-color": "#2b2d3133",
+>      "--ftbr-module-border-thickness": "0px",
+>      "--ftbr-module-bottom-border-color": "#23252a",
+>      "--ftbr-module-clickable-bg-color": "#00000000",
+>      "--ftbr-module-clickable-bg-color-focused": "#2a2c31",
+>      "--ftbr-module-clickable-bg-color-hovered": "#24262b",
+>      "--ftbr-module-font-color": "#d7d7d7",
+>      "--ftbr-module-font-color-focused": "#ffffff",
+>      "--ftbr-module-font-color-hover": "#ffffff",
+>      "--ftbr-module-full-height": "22px",
+>      "--ftbr-module-left-border-color": "#23252a",
+>      "--ftbr-module-right-border-color": "#23252a",
+>      "--ftbr-module-state-heighta": "22px",
+>      "--ftbr-module-top-border-color": "#2b2d31",
+>      "--ftbr-module-unclickable-bg-color": "#00000000",
+>      "--ftbr-module-unclickable-bg-color-hovered": "#00000000",
+>      "--ftbr-right-border-color": "#2b2d3133",
+>      "--ftbr-toolbar-base-height-str": "32px",
+>      "--ftbr-toolbar-base-width-str": "66%",
+>      "--ftbr-toolbar-distance-maximized-topa": "0px",
+>      "--ftbr-toolbar-state-height-strs": "32px",
+>      "--ftbr-toolbar-state-width-stra": "100%",
+>      "--ftbr-toolbar-userhome-pfp-border-color": "#3a3d44",
+>      "--ftbr-toolbar-userhome-pfp-border-color-hover": "#4a4e57",
+>      "--ftbr-top-border-color": "#2b2d3133",
+>      "--inactive-name-num-work-bdr-color-bot": "#2a2c30",
+>      "--inactive-name-num-work-bdr-color-bot-state": "#2f3136",
+>      "--inactive-name-num-work-bdr-color-left": "#2a2c30",
+>      "--inactive-name-num-work-bdr-color-left-state": "#2f3136",
+>      "--inactive-name-num-work-bdr-color-right": "#2a2c30",
+>      "--inactive-name-num-work-bdr-color-right-state": "#2f3136",
+>      "--inactive-name-num-work-bdr-color-top": "#2a2c30",
+>      "--inactive-name-num-work-bdr-color-top-state": "#2f3136",
+>      "--inactive-name-num-work-bgcolor": "#181a1e",
+>      "--inactive-name-num-work-bgcolor-state": "#1b1d21",
+>      "--inactive-name-num-work-color": "#a9b0b7",
+>      "--inactive-name-num-work-color-state": "#c2c8cf",
+>      "--rightg-horizontal-pos": "-14px",
+>      "--toolbar-hovered-bottom-border-color": "#2b2d3166",
+>      "--toolbar-hovered-left-border-color": "#2b2d3166",
+>      "--toolbar-hovered-right-border-color": "#2b2d3166",
+>      "--toolbar-hovered-top-border-color": "#2b2d3166",
+>      "--toolbar-module-hovered-bottom-border-color": "#34363b",
+>      "--toolbar-module-hovered-left-border-color": "#34363b",
+>      "--toolbar-module-hovered-right-border-color": "#34363b",
+>      "--toolbar-module-hovered-top-border-color": "#34363b",
+>      "--toolbar-modules-box-shadow-color": "#00000000",
+>      "--toolbar-modules-hovered-outer-box-shadow": "0px 0px 0px 0px",
+>      "--toolbar-modules-outer-box-shadow": "0px 0px 0px 0px",
+>      "--toolbar-onmax-modules-drop-shadow-control": "0px 0px 0px 0px"
+>    }
+> ```
+> </details>
 
 ---
 
