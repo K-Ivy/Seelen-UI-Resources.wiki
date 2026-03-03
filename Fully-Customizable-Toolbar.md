@@ -1,17 +1,17 @@
-### How to apply a preset
-╰╴ First, **CLOSE** out of Seelen UI and:
+### How to apply a preset >
+╰╴ First, optionally **CLOSE** out of Seelen UI and:
 
-・**Open** > "C:\Users\USER\AppData\Roaming\com.seelen.seelen-ui\settings.json"
+1. **Open** > "C:\Users\USER\AppData\Roaming\com.seelen.seelen-ui\settings.json"
 
-・**Find** > `"@k-ivy/kivy-custom-ftbr": {}` (If values present, you can manually clear or clear it by reseting all values to default from theme settings),
+2. **Find** > `"534af088-a010-4f1e-a886-21fb58ae4393": {}`
 
-・**Replace** with a preset from below, save, and launch back in. **Ensure proper indentation is kept!**
-- **Note**: If you have multiple themes with settings, ensure you add " , " at the end of " } " if required (check if it is present before you replace):
-```
-    "@k-ivy/kivy-custom-ftbr": {
-      "--variable-example": "0px",
-    },
-```
+* If not present, you can manually add it or go to the theme settings and change any value from it's default and it will create it.
+
+3. **Replace** with a preset from below, save, and launch back in (if required).
+
+* **Ensure proper indentation and syntax is kept! Otherwise it will break.**
+
+---
 
 **Preset Types:**
 
