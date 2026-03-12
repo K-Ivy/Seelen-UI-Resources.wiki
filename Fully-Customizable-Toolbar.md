@@ -181,7 +181,7 @@
 > </details>
  
 
-<!-- hide -->
+<!-- /hide -->
 
 ♦ **Bubbles**
 
