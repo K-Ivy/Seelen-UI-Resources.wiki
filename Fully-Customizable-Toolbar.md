@@ -611,6 +611,7 @@
 > </details>
  
 
+<!-- hide -->
 ♦ **Islet**
 
 <img width="986" height="22" alt="12" src="https://github.com/user-attachments/assets/8e629d10-95fa-4ca8-905d-148d1a8d5c45" />
@@ -722,6 +723,8 @@
 > ```
 > </details>
  
+
+<!-- /hide -->
 
 ♦ **Bubbles**
 
