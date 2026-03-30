@@ -1,4 +1,4 @@
-_> If you have a request, create a post in issues or you may directly contribute_.
+# OUTDATED AS OF 3/30/26 - Will be updated with the changes and new additions
 
 ## Available Animations
 ↳ **pop-weak**
