@@ -1,6 +1,7 @@
-# OUTDATED AS OF 3/30/26 - Will be updated with the changes and new additions
+## Creator Guide
+https://github.com/user-attachments/assets/7b04f5dd-6be4-42e9-a1bd-e1a33ec8b398
 
-## Available Animations
+## Some Available Animations
 ↳ **pop-weak**
 
 https://github.com/user-attachments/assets/e986bf44-622f-4351-bbfb-8a1f0fa4d716
