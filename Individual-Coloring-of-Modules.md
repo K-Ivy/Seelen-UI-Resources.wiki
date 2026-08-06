@@ -1,4 +1,4 @@
-# Extra Slots USAGE Guide:
+# FANCY TOOLBAR Extra Slots USAGE Guide:
 1. Go to `C:\Users\USER\AppData\Roaming\com.seelen.seelen-ui\plugins` and **open** your plugin's **.yml**
 2. Update the plugin's ID to match one of those listed below. 
 
@@ -7,8 +7,7 @@
 
 https://github.com/user-attachments/assets/51203c30-d532-41d9-9151-dc6bdd475f86
 
----
-## AVAILABLE IDS FOR USE:
+### AVAILABLE IDS FOR USE:
 - **@color/color-extra-one**
 - **@color/color-extra-two**
 - **@color/color-extra-three**
@@ -16,7 +15,7 @@ https://github.com/user-attachments/assets/51203c30-d532-41d9-9151-dc6bdd475f86
 - **@color/color-extra-five**
 - **@color/color-extra-six**
 - **@color/color-extra-seven**
-- **@color/color-extra-eigth**
+- **@color/color-extra-eighth**
 - **@color/color-extra-nine**
 - **@color/color-extra-ten**
 - **@color/color-extra-eleven**
@@ -34,3 +33,10 @@ https://github.com/user-attachments/assets/51203c30-d532-41d9-9151-dc6bdd475f86
 - **@color/color-extra-twentythree**
 - **@color/color-extra-twentyfour**
 - **@color/color-extra-twentyfive**
+- **@color/color-extra-twentysix**
+- **@color/color-extra-twentyseven**
+- **@color/color-extra-twentyeight**
+- **@color/color-extra-twentynine**
+- **@color/color-extra-thirty**
+
+---
