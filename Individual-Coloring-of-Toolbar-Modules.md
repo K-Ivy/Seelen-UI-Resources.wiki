@@ -38,5 +38,3 @@ https://github.com/user-attachments/assets/51203c30-d532-41d9-9151-dc6bdd475f86
 - **@color/color-extra-twentyeight**
 - **@color/color-extra-twentynine**
 - **@color/color-extra-thirty**
-
----
